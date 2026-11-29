@@ -87,3 +87,21 @@ feature engineering;
 | 4  | Integridade          | Possíveis alterações nas bases originais.                | Geração de hashes SHA-256.                          | Identificar mudanças nos dados.                   | Maior rastreabilidade das bases.                   |
 | 5  | Documentação         | Falta de registro das configurações utilizadas.          | Criação do arquivo `registro_reprodutibilidade.json`. | Registrar as condições de processamento.        | Facilita consultas e futuras reproduções.          |
 | 6  | Verificação de arquivos | Necessidade de conferir os arquivos finais.            | Verificação da existência dos arquivos.             | Garantir a disponibilidade dos arquivos da entrega.| Identificação de arquivos encontrados ou ausentes. |
+
+# Diário de Decisões — Frente 4: Criação do Streamlit e do relatorio
+
+**Projeto:** Ciência de Dados
+
+**Integrantes da Frente 4:** Carlos Gabriel Monteiro de Sousa
+
+**Data de início:** 27/11/2026
+
+**Última atualização:** xx/11/2026
+
+| Nº | Etapa                | Problema encontrado                                      | Decisão tomada                                      | Justificativa                                      | Impacto nos dados                                  |
+|----|----------------------|----------------------------------------------------------|-----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
+| 1  | Analise do que será feito primeiro    | Foi encontrado uma necessidade de saber se começava primeiro pela criação do painel ou inicio do relatorio    | Decidido começar pelo relatorio para que houvesse tempo habil para os outros integrantes conferrisem o que diz respeito a cada um no relatorio               | Garantir mais tempo para anlise      | Além de ter mais tempo para correção podemos avaliar a parte de cada um e indentificar previamente erros.             |
+| 2  | Busca de modelo de relatorio | Necessidade de um modelo tecnico de relatorio     | Foi pedido para a IA fazer um arquivo .md com o que era necessario nesse ralatorio             |Ter a possibilidade de trabalhar com uma estrutura mais tecnica com espaço para estruturar os pensamentos seguindo uma logica usada em relatorios reais                  | Facilita a construção de raciocinio e garante que vai ser aborddado todos os pontos necessarios                 |
+| 3  | Começo do relatorio         | Necessidade de verificar um  modelo já formatado e pre-pronto em world para começar     | Utilizar um artigo já feito previamente em outra atividade                       | O texto já está formatado e padronizado            | Auxilia na padronização do relatorio e garante uma organização do arquivo a nivel cientifico      |
+| 4  | Analise de dados no relatorio          | Percebeu-se que a Frente_2.ipynb não utilizou-se do csv limpo                | Utilização dos dados não limpos na parte de tratamento e limpeza para evidenciar resultados e comparar-los                         | Gerar um repertorio mais firme com uma amostra real de resultado                  | Impacto significativo na confiança do relatorio já que ele mostra o antes e o depois do tratamento
+
