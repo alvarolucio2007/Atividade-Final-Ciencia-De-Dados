@@ -88,7 +88,7 @@ feature engineering;
 | 5  | Documentação         | Falta de registro das configurações utilizadas.          | Criação do arquivo `registro_reprodutibilidade.json`. | Registrar as condições de processamento.        | Facilita consultas e futuras reproduções.          |
 | 6  | Verificação de arquivos | Necessidade de conferir os arquivos finais.            | Verificação da existência dos arquivos.             | Garantir a disponibilidade dos arquivos da entrega.| Identificação de arquivos encontrados ou ausentes. |
 
-# Diário de Decisões — Frente 4: Criação do Streamlit e do relatorio
+# Diário de Decisões — Frente 4: Desenvolvimento do Streamlit e elaboração do relatório
 
 **Projeto:** Ciência de Dados
 
@@ -96,12 +96,13 @@ feature engineering;
 
 **Data de início:** 27/11/2026
 
-**Última atualização:** xx/11/2026
+**Última atualização:** 29/11/2026
 
-| Nº | Etapa                | Problema encontrado                                      | Decisão tomada                                      | Justificativa                                      | Impacto nos dados                                  |
-|----|----------------------|----------------------------------------------------------|-----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| 1  | Analise do que será feito primeiro    | Foi encontrado uma necessidade de saber se começava primeiro pela criação do painel ou inicio do relatorio    | Decidido começar pelo relatorio para que houvesse tempo habil para os outros integrantes conferrisem o que diz respeito a cada um no relatorio               | Garantir mais tempo para anlise      | Além de ter mais tempo para correção podemos avaliar a parte de cada um e indentificar previamente erros.             |
-| 2  | Busca de modelo de relatorio | Necessidade de um modelo tecnico de relatorio     | Foi pedido para a IA fazer um arquivo .md com o que era necessario nesse ralatorio             |Ter a possibilidade de trabalhar com uma estrutura mais tecnica com espaço para estruturar os pensamentos seguindo uma logica usada em relatorios reais                  | Facilita a construção de raciocinio e garante que vai ser aborddado todos os pontos necessarios                 |
-| 3  | Começo do relatorio         | Necessidade de verificar um  modelo já formatado e pre-pronto em world para começar     | Utilizar um artigo já feito previamente em outra atividade                       | O texto já está formatado e padronizado            | Auxilia na padronização do relatorio e garante uma organização do arquivo a nivel cientifico      |
-| 4  | Analise de dados no relatorio          | Percebeu-se que a Frente_2.ipynb não utilizou-se do csv limpo                | Utilização dos dados não limpos na parte de tratamento e limpeza para evidenciar resultados e comparar-los                         | Gerar um repertorio mais firme com uma amostra real de resultado                  | Impacto significativo na confiança do relatorio já que ele mostra o antes e o depois do tratamento
+| Nº | Etapa | Problema encontrado | Decisão tomada | Justificativa | Impacto na entrega |
+|---|---|---|---|---|---|
+| 1 | Planejamento das atividades | Era necessário definir se o desenvolvimento do painel ou a elaboração do relatório seria iniciado primeiro. | Priorizar a elaboração do relatório, reservando tempo para que os demais integrantes revisassem as seções sob sua responsabilidade. | Ampliar o período disponível para análise e revisão do documento. | A decisão permite revisar as contribuições individuais e identificar inconsistências com antecedência. |
+| 2 | Definição da estrutura do relatório | Era necessário estabelecer uma estrutura técnica para organizar o relatório. | Solicitar à IA a criação de um arquivo Markdown com uma estrutura inicial e os tópicos necessários. | Utilizar uma estrutura de referência que organize o conteúdo e permita desenvolver os argumentos de forma lógica. | A estrutura facilita a organização do raciocínio e a verificação de que os tópicos necessários foram contemplados. |
+| 3 | Seleção de modelo para o relatório | Era necessário dispor de um documento previamente formatado para orientar a elaboração do relatório. | Utilizar como referência um artigo produzido anteriormente em outra atividade. | Aproveitar um exemplo com formatação e padronização já definidas. | A referência auxilia na padronização e na organização formal do relatório. |
+| 4 | Análise dos dados apresentados no relatório | Observou-se que o notebook `Frente_2.ipynb` não utilizou o arquivo CSV limpo. | Utilizar, na etapa de tratamento e limpeza, os dados não tratados para demonstrar os resultados e compará-los com os dados após o processamento. | Apresentar evidências comparáveis dos efeitos das etapas de tratamento e limpeza. | A comparação entre os dados originais e tratados contribui para avaliar a consistência dos resultados apresentados no relatório. |
+| 5 | Implementação do painel interativo | Era necessário disponibilizar os indicadores por categoria em uma interface que permitisse explorar os resultados. | Desenvolver o aplicativo em `app.py`, utilizando Streamlit e o arquivo `indicadores_por_categoria.csv` como fonte dos dados agregados. Organizar a interface em visão geral, análise de problemas e detalhamento, com filtros por volume de itens e categoria. | Facilitar a exploração dos indicadores de atraso, avaliações baixas e participação média do frete, mantendo a análise acessível por categoria. | A aplicação apresenta métricas, gráficos e tabelas filtráveis. Os filtros afetam a visualização dos resultados carregados, sem modificar o arquivo de dados de origem. |
 
