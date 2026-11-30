@@ -1,0 +1,98 @@
+﻿coluna,descricao
+order_id,Identificador único do pedido.
+order_item_id,Número sequencial do item dentro do pedido.
+product_id,Identificador único do produto.
+seller_id,Identificador único do vendedor.
+shipping_limit_date,Data limite para o vendedor realizar o envio.
+price,"Preço do produto, sem considerar o frete."
+freight_value,Valor do frete associado ao item.
+product_category_name,Categoria à qual o produto pertence.
+order_status,Situação do pedido no sistema.
+order_delivered_customer_date,Data efetiva de entrega ao cliente.
+order_estimated_delivery_date,Data estimada para entrega do pedido.
+review_score,Média das notas de avaliação associadas ao pedido.
+pedido_atrasado,Indicador binário de atraso: 1 para entrega após a data estimada e 0 para entrega no prazo. Nulo quando não há dados suficientes.
+avaliacao_baixa,Indicador binário de avaliação baixa: 1 para notas até 2 e 0 para notas acima de 2. Nulo quando não existe avaliação.
+frete_percentual_preco,Percentual do valor do frete em relação ao preço do produto.
+valor_total_item,"Valor total do item, calculado pela soma do preço com o frete."
+categoria_alimentos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_alimentos_bebidas,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_artes,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_artes_e_artesanato,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_artigos_de_festas,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_artigos_de_natal,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_audio,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_automotivo,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_bebes,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_bebidas,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_beleza_saude,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_brinquedos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_cama_mesa_banho,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_casa_conforto,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_casa_conforto_2,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_casa_construcao,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_cds_dvds_musicais,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_cine_foto,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_climatizacao,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_consoles_games,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_construcao_ferramentas_construcao,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_construcao_ferramentas_ferramentas,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_construcao_ferramentas_iluminacao,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_construcao_ferramentas_jardim,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_construcao_ferramentas_seguranca,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_cool_stuff,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_dvds_blu_ray,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_eletrodomesticos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_eletrodomesticos_2,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_eletronicos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_eletroportateis,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_esporte_lazer,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_bolsas_e_acessorios,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_calcados,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_esporte,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_roupa_feminina,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_roupa_infanto_juvenil,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_roupa_masculina,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fashion_underwear_e_moda_praia,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_ferramentas_jardim,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_flores,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_fraldas_higiene,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_industria_comercio_e_negocios,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_informatica_acessorios,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_instrumentos_musicais,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_la_cuisine,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_livros_importados,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_livros_interesse_geral,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_livros_tecnicos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_malas_acessorios,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_market_place,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_colchao_e_estofado,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_cozinha_area_de_servico_jantar_e_jardim,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_decoracao,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_escritorio,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_quarto,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_moveis_sala,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_musica,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_papelaria,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_pc_gamer,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_pcs,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_perfumaria,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_pet_shop,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_portateis_casa_forno_e_cafe,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_portateis_cozinha_e_preparadores_de_alimentos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_relogios_presentes,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_seguros_e_servicos,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_sem_categoria,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_sinalizacao_e_seguranca,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_tablets_impressao_imagem,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_telefonia,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_telefonia_fixa,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+categoria_utilidades_domesticas,Variável binária criada por One-Hot Encoding. Indica a presença da categoria correspondente.
+price_minmax,"Variável numérica normalizada pela técnica Min-Max, utilizando os parâmetros de referência da base original."
+price_zscore,"Variável numérica padronizada pela técnica Z-Score, utilizando os parâmetros de referência da base original."
+freight_value_minmax,"Variável numérica normalizada pela técnica Min-Max, utilizando os parâmetros de referência da base original."
+freight_value_zscore,"Variável numérica padronizada pela técnica Z-Score, utilizando os parâmetros de referência da base original."
+frete_percentual_preco_minmax,"Variável numérica normalizada pela técnica Min-Max, utilizando os parâmetros de referência da base original."
+frete_percentual_preco_zscore,"Variável numérica padronizada pela técnica Z-Score, utilizando os parâmetros de referência da base original."
+valor_total_item_minmax,"Variável numérica normalizada pela técnica Min-Max, utilizando os parâmetros de referência da base original."
+valor_total_item_zscore,"Variável numérica padronizada pela técnica Z-Score, utilizando os parâmetros de referência da base original."
